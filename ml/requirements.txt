@@ -1,0 +1,5 @@
+# Copyright 2026 Xilbi Sistemas de Informacion SL
+# SPDX-License-Identifier: Apache-2.0
+numpy>=1.26,<2.3
+pandas>=2.2,<3
+tensorflow-cpu>=2.16,<3
